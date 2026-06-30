@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0302/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0302/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 廣黃帝本行記
+  date: '2015-08-28 23:44:34.488258'
+  source:
+    repository: kanripo
+    path: KR5a0302
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0302_000-ZTDZ.yaml, hash: 'sha256:a5fa757f27b7e16702eb59d03008ad02a7537691829d47d5384c22bcc76998d1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0302_000-ZTDZ.markers.yaml, hash: 'sha256:8c8f7c95a35c10b7da40756c4fac7f1b553ac6810067dd7d5ea25cc78f962e1b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0302_SJB_000-050032a
+    span:
+    - body
+    - 0
+    - 4142
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f6a6d7375c9427be820283f098a3de7d973f67330fdbf1a50321921a43e24014
